@@ -1,7 +1,8 @@
-#include <stdio.h>
-int main(void)
+#include<stdio.h>
+int main()
 {
-	printf("name: diana \n");
-	printf("programme: BSF");
-	return 0;
+printf("Name: Ninsiima Diana\n");
+printf("Programme: BSF\n");
+printf("Registration No: VU-BSF-2607-3592-DAY");
+return 0;
 }
